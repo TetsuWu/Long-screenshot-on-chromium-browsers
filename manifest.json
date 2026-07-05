@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "LongShot - Full Page Screenshot",
+  "version": "1.0.0",
+  "description": "Capture a full-page scrolling screenshot of the current webpage and download it as PNG.",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "action": {
+    "default_title": "LongShot",
+    "default_popup": "popup.html"
+  }
+}

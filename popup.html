@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LongShot</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main>
+    <h1>LongShot</h1>
+    <p class="hint">擷取目前頁面的網頁長截圖。</p>
+
+    <label class="row">
+      <input id="hideFixed" type="checkbox" checked />
+      <span>擷取時隱藏固定浮動元素，減少重複頁首</span>
+    </label>
+
+    <button id="captureBtn">擷取完整網頁</button>
+    <button id="cancelBtn" class="secondary" hidden>取消</button>
+
+    <div class="progress" aria-live="polite">
+      <div id="bar"></div>
+    </div>
+    <p id="status">準備就緒</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
